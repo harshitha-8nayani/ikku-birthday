@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Iqra 🌿</title>
+<meta name="claude:search" content="A sage green and cream botanical birthday scrapbook made for a best friend. Visitors open a surprise, read a handwritten letter, flip through Polaroid photo memories in a lightbox, follow a friendship timeline, open an animated gift box and blow out cake candles. A digital birthday card or memory book.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="sp" viewBox="0 0 200 60"><path d="M10 50 Q100 10 190 50" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><ellipse cx="40" cy="32" rx="12" ry="5" transform="rotate(-35 40 32)"/><ellipse cx="70" cy="22" rx="12" ry="5" transform="rotate(-20 70 22)"/><ellipse cx="130" cy="22" rx="12" ry="5" transform="rotate(20 130 22)"/><ellipse cx="160" cy="32" rx="12" ry="5" transform="rotate(35 160 32)"/></g><g fill="#fff" stroke="#A3B18A"><circle cx="100" cy="9" r="6"/><circle cx="92" cy="17" r="6"/><circle cx="108" cy="17" r="6"/><circle cx="95" cy="26" r="6"/><circle cx="105" cy="26" r="6"/></g><circle cx="100" cy="19" r="4" fill="#e9c46a"/></symbol></svg>
+<div id="sky"></div>
+<canvas id="fx"></canvas>
+<main>
+<section id="hero"><div>
+<svg class="sprig" viewBox="0 0 200 60"><use href="#sp"/></svg>
+<span class="cakeE">🎂</span>
+<h1>Happy Birthday, Iqra! 🤍</h1>
+<p class="name">IQRA KISHWAR</p>
+<p class="hand" style="font-size:1.7rem;margin:0 0 1.4em">A little world made especially for you.</p>
+<button class="btn" id="open">Open your birthday surprise</button><p class="hand" style="font-size:1.35rem;color:var(--muted);max-width:30em;margin:1.6em auto 0">One random bus seat, two different branches, countless memories, silly fights and one beautiful friendship that stayed.</p>
+</div></section>
+
+<section id="letter"><div class="wrap">
+<h2>A special letter for you 💌</h2>
+<div class="letter">
+<svg class="corner tl" viewBox="0 0 200 60"><use href="#sp"/></svg><svg class="corner br" viewBox="0 0 200 60"><use href="#sp"/></svg>
+<p>Dear Iqra,</p>
+<p>Happy Birthday to one of the most special people in my life!</p>
+<p>Sometimes I wonder how a simple bus journey could bring someone so special into my life. We started as two students from different branches, sitting beside each other in a college bus, without knowing how beautiful this friendship would become.</p>
+<p>From listening to songs and playing music to fighting over window seats, opening and closing windows, laughing over silly things and arguing about absolutely nothing, we have collected so many memories.</p>
+<p>We changed buses, but somehow our friendship never changed. We had our fights, disagreements and misunderstandings, but we always found our way back to each other.</p>
+<p>I’m genuinely grateful for every little moment, every laugh, every silly fight and every memory we’ve created.</p>
+<p>I wish you endless happiness, success, love and everything your heart wishes for.</p>
+<p>Keep smiling, keep shining and never stop being the wonderful person you are.</p>
+<p>Happy Birthday once again, my favourite bus companion and best friend!</p>
+<p class="sig">With lots of love 🤍<br>Sony</p>
+</div></div></section>
+
+<section id="memories"><div class="wrap">
+<h2>Little moments, forever memories 🌿</h2>
+<p class="sub">Tap any photo to see it bigger.</p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="reasons"><div class="wrap">
+<h2>A few reasons why you’re special to me</h2>
+<p class="sub">Just a few. The full list would never end.</p>
+<div class="reasons" id="rs"></div>
+</div></section>
+
+<section id="timeline"><div class="wrap">
+<h2>It all started with a bus seat…</h2>
+<p class="sub">Different branches, different classes, different buses… but somehow, always together.</p>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="funny"><div class="wrap">
+<h2>Things only we would understand!</h2>
+<p class="sub">Tap a card to flip it 😂</p>
+<div class="fun" id="fun"></div>
+</div></section>
+
+<section id="gift"><div class="wrap">
+<h2>One more surprise</h2>
+<p class="sub">Go on, tap the box.</p>
+<button class="box" id="box" aria-label="Open the gift"><span class="l"><span class="bow">🎀</span></span><span class="b"></span></button>
+<div class="msg" id="msg"><p>Surprise, Iqra!</p><p style="font-size:1.45rem">You deserve all the happiness in the world. Thank you for being part of my journey. Here’s to more songs, more bus journeys, more window-seat fights and countless memories together!</p><button class="btn" id="more" style="margin-top:14px">One more surprise</button><p id="more2" class="msg" style="font-size:1.5rem">🚌 One random bus seat, two different branches, countless memories, silly fights and one beautiful friendship that stayed. 🤍</p></div>
+</div></section>
+
+<section id="party"><div class="balloons" id="bl"></div><div class="wrap" style="position:relative">
+<h2>Let’s celebrate!</h2>
+<p id="count"></p>
+<div class="cake"><div class="candles" id="cd"></div><div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div></div>
+<p class="sub" id="cmsg">Make a wish, then tap each candle to blow it out.</p>
+</div></section>
+
+<section id="final"><div class="wrap">
+<svg class="sprig" viewBox="0 0 200 60" style="display:block;margin:0 auto 20px"><use href="#sp"/></svg>
+<blockquote><p>Different branches, different classes, different buses… but somehow, always together.</p><p>Who knew that sitting beside a random person in a college bus would give me a friendship filled with so many memories?</p><p>From sharing songs to fighting over window seats, from changing buses to solving our little fights, every moment has become a part of our story.</p><p>Thank you for being you, Iqra.</p><p>No matter how much life changes, I hope we always keep this beautiful friendship alive.</p><p>Happy Birthday, my favourite bus companion and best friend!</p><p>Here’s to more journeys, more laughter, more silly fights and endless memories. 🤍</p></blockquote>
+</div></section>
+</main>
+<footer>Made with endless love, memories and a little bit of magic – just for Iqra Kishwar 🌿</footer>
+
+<div id="lb" role="dialog" aria-modal="true"><button class="lbb" id="lbx" aria-label="Close">✕</button><button class="lbb" id="lbp" aria-label="Previous">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button class="lbb" id="lbn" aria-label="Next">›</button></div>
+<button id="music" aria-label="Play music">♫</button>
+
+<script src="script.js"></script>
+</body>
+</html>
