@@ -1,18 +1,18 @@
 /* ===== EDIT YOUR PHOTOS & CAPTIONS HERE ===== */
 const PHOTOS=[
-{src:"assets/images/photo-01.jpg",cap:"A memory I’ll always keep."},
-{src:"assets/images/photo-02.jpg",cap:"Just us being us."},
-{src:"assets/images/photo-03.jpg",cap:"One of those unforgettable days."},
-{src:"assets/images/photo-04.jpg",cap:"Our little moments."},
-{src:"assets/images/photo-05.jpg",cap:"Forever one of my favourites."},
-{src:"assets/images/photo-06.jpg",cap:"A memory I’ll always keep."},
-{src:"assets/images/photo-07.jpg",cap:"Just us being us."},
-{src:"assets/images/photo-08.jpg",cap:"One of those unforgettable days."},
-{src:"assets/images/photo-09.jpg",cap:"Our little moments."},
-{src:"assets/images/photo-10.jpg",cap:"Forever one of my favourites."},
-{src:"assets/images/photo-11.jpg",cap:"A memory I’ll always keep."},
-{src:"assets/images/photo-12.jpg",cap:"Just us being us."},
-{src:"assets/images/photo-14.jpg",cap:"One of those unforgettable days."}];
+{src:"assets/images/photo-01.jpeg",cap:"A memory I’ll always keep."},
+{src:"assets/images/photo-02.jpeg",cap:"Just us being us."},
+{src:"assets/images/photo-03.jpeg",cap:"One of those unforgettable days."},
+{src:"assets/images/photo-04.jpeg",cap:"Our little moments."},
+{src:"assets/images/photo-05.jpeg",cap:"Forever one of my favourites."},
+{src:"assets/images/photo-06.jpeg",cap:"A memory I’ll always keep."},
+{src:"assets/images/photo-07.jpeg",cap:"Just us being us."},
+{src:"assets/images/photo-08.jpeg",cap:"One of those unforgettable days."},
+{src:"assets/images/photo-09.jpeg",cap:"Our little moments."},
+{src:"assets/images/photo-10.jpeg",cap:"Forever one of my favourites."},
+{src:"assets/images/photo-11.jpeg",cap:"A memory I’ll always keep."},
+{src:"assets/images/photo-12.jpeg",cap:"Just us being us."},
+{src:"assets/images/photo-14.jpeg",cap:"One of those unforgettable days."}];
 const REASONS=["Because you make ordinary days memorable.","Because every bus journey became special with you.","Because we can laugh over the smallest things.","Because even after fights, we find our way back.","Because we share countless memories.","Because life gave me a beautiful friendship through one random seat."];
 /* Chapters: set photo to a PHOTOS index (e.g. photo:3) to show a real picture, or null for the illustration */
 const TIMELINE=[
